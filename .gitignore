@@ -24,8 +24,6 @@ build/
 *.tsbuildinfo
 
 # ---------- Env / Secrets ----------
-.env
-.env.local
 .env.*.local
 *.env
 !.env.example
@@ -45,7 +43,6 @@ desktop.ini
 
 # ---------- Editors ----------
 .idea/
-.vscode/
 *.swp
 
 # ---------- Logs ----------
@@ -59,3 +56,4 @@ yarn-error.log*
 coverage/
 .tmp/
 .cache/
+config.bat

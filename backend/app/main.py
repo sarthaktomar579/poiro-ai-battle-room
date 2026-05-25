@@ -23,6 +23,8 @@ from .routers import rounds as rounds_router
 from .routers import ws as ws_router
 from .workers.job_worker import job_queue
 
+import utils.transport
+import utils.session
 logging.basicConfig(
     level=logging.INFO,
     format="%(asctime)s %(levelname)s %(name)s %(message)s",
